@@ -1,0 +1,1 @@
+# TM---Practica-12-TENSORFLOW-LITE-Clasificaci-n
